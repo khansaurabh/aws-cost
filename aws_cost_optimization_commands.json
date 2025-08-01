@@ -1,0 +1,65 @@
+{
+  "cost_explorer_commands": {
+    "cost_analysis": [
+      {
+        "description": "Get EC2 costs by instance type for last 90 days",
+        "command": "aws ce get-cost-and-usage \\\n    --time-period Start=2025-05-03,End=2025-08-01 \\\n    --granularity MONTHLY \\\n    --metrics BlendedCost \\\n    --group-by Type=DIMENSION,Key=SERVICE \\\n    --group-by Type=DIMENSION,Key=INSTANCE_TYPE \\\n    --filter file://ec2-filter.json"
+      },
+      {
+        "description": "Get savings plan recommendations",
+        "command": "aws ce get-savings-plans-purchase-recommendation \\\n    --savings-plans-type COMPUTE_SP \\\n    --term-in-years ONE_YEAR \\\n    --payment-option NO_UPFRONT \\\n    --lookback-period-in-days 60"
+      },
+      {
+        "description": "Get right-sizing recommendations",
+        "command": "aws ce get-rightsizing-recommendation \\\n    --service EC2-Instance \\\n    --configuration AccountScope=PAYER,BenefitsConsidered=true,RecommendationTarget=SAME_INSTANCE_FAMILY"
+      },
+      {
+        "description": "Get usage report for EC2 instances",
+        "command": "aws ce get-usage-forecast \\\n    --time-period Start=2025-08-01,End=2025-08-31 \\\n    --metric BLENDED_COST \\\n    --granularity MONTHLY \\\n    --filter file://ec2-filter.json"
+      }
+    ],
+    "monitoring_setup": [
+      {
+        "description": "Create budget for EC2 costs",
+        "command": "aws budgets create-budget \\\n    --account-id 905794717327 \\\n    --budget file://ec2-budget.json"
+      },
+      {
+        "description": "Create cost anomaly detector",
+        "command": "aws ce create-anomaly-detector \\\n    --anomaly-detector Name=EC2-Cost-Anomaly,MonitorType=DIMENSIONAL \\\n    --dimension-key SERVICE \\\n    --dimension-value-list \"Amazon Elastic Compute Cloud - Compute\" "
+      }
+    ]
+  },
+  "ec2_optimization_commands": {
+    "instance_analysis": [
+      {
+        "description": "List all running EC2 instances with details",
+        "command": "aws ec2 describe-instances \\\n    --filters \"Name=instance-state-name,Values=running\" \\\n    --query 'Reservations[].Instances[].[InstanceId,InstanceType,State.Name,LaunchTime,Tags[?Key==`Name`].Value|[0]]' \\\n    --output table"
+      },
+      {
+        "description": "Get CloudWatch metrics for CPU utilization",
+        "command": "aws cloudwatch get-metric-statistics \\\n    --namespace AWS/EC2 \\\n    --metric-name CPUUtilization \\\n    --dimensions Name=InstanceId,Value=INSTANCE_ID_HERE \\\n    --start-time $(date -u -d '30 days ago' +%Y-%m-%dT%H:%M:%S) \\\n    --end-time $(date -u +%Y-%m-%dT%H:%M:%S) \\\n    --period 3600 \\\n    --statistics Average,Maximum"
+      },
+      {
+        "description": "Create CloudWatch dashboard for cost monitoring",
+        "command": "aws cloudwatch put-dashboard \\\n    --dashboard-name \"Cost-Optimization-Dashboard\" \\\n    --dashboard-body file://cost-dashboard.json"
+      }
+    ],
+    "savings_plans": [
+      {
+        "description": "Purchase compute savings plan (example)",
+        "command": "aws savingsplans create-savings-plan \\\n    --savings-plan-type Compute \\\n    --term-duration-in-years 1 \\\n    --payment-option NoUpfront \\\n    --commitment 100 \\\n    --upfront-payment-amount 0 \\\n    --tags Key=Purpose,Value=CostOptimization"
+      }
+    ],
+    "spot_instances": [
+      {
+        "description": "Create spot fleet request",
+        "command": "aws ec2 request-spot-fleet \\\n    --spot-fleet-request-config file://spot-fleet-config.json"
+      },
+      {
+        "description": "Describe spot price history",
+        "command": "aws ec2 describe-spot-price-history \\\n    --instance-types t3.medium t3a.medium \\\n    --product-descriptions \"Linux/UNIX\" \\\n    --availability-zone ap-south-1a \\\n    --max-results 10"
+      }
+    ]
+  },
+  "generated_date": "2025-08-01T16:07:07.687016"
+}

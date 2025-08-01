@@ -1,0 +1,108 @@
+{
+  "report_metadata": {
+    "generated_date": "2025-08-01T16:03:30.732676",
+    "source_file": "aws_cost-opt.pdf",
+    "file_size_mb": 0.92
+  },
+  "executive_summary": {
+    "total_services_identified": 14,
+    "cost_figures_found": 10,
+    "savings_opportunities": 2,
+    "recommendations_count": 15
+  },
+  "aws_services_identified": [
+    "EC2",
+    "Lambda",
+    "RDS",
+    "CloudTrail",
+    "Spot Instances",
+    "S3",
+    "CloudFront",
+    "Savings Plans",
+    "IAM",
+    "CloudWatch",
+    "EBS",
+    "Route 53",
+    "VPC",
+    "ELB"
+  ],
+  "cost_figures": [
+    "$0.056",
+    "$0.056",
+    "$0.0112",
+    "$0.0123",
+    "$0.0124",
+    "$0.0224",
+    "$0.0246",
+    "$0.0248",
+    "$0.0448",
+    "$0.0493"
+  ],
+  "potential_savings_percentages": [
+    "17.4%",
+    "28.1%"
+  ],
+  "optimization_recommendations": [
+    {
+      "keyword": "savings plan",
+      "recommendation": "t3.micro Linux instance usage covered by Compute Savings Plans 47.541 Hrs (USD\u00a00.53) $0.0123 per On Demand Linux t3a.small Instance Hour 1,114.883 Hrs USD\u00a013.71 t3a.small Linux instance usage covered ..."
+    },
+    {
+      "keyword": "savings plan",
+      "recommendation": "t3a.small Linux instance usage covered by Compute Savings Plans 1,114.883 Hrs (USD\u00a013.71) $0.0124 per On Demand Linux t2.micro Instance Hour 1,962.951 Hrs USD\u00a024.34 t2.micro Linux instance usage cover..."
+    },
+    {
+      "keyword": "savings plan",
+      "recommendation": "t2.micro Linux instance usage covered by Compute Savings Plans 1,962.951 Hrs (USD\u00a024.34) $0.0224 per On Demand Linux t3.small Instance Hour 557.891 Hrs USD\u00a012.50 t3.small Linux instance usage covered ..."
+    },
+    {
+      "keyword": "savings plan",
+      "recommendation": "t3.small Linux instance usage covered by Compute Savings Plans 557.891 Hrs (USD\u00a012.50) $0.0246 per On Demand Linux t3a.medium Instance Hour 5,026.007 Hrs USD\u00a0123.64 t3a.medium Linux instance usage cov..."
+    },
+    {
+      "keyword": "savings plan",
+      "recommendation": "t3a.medium Linux instance usage covered by Compute Savings Plans 5,026.007 Hrs (USD\u00a0123.64) $0.0248 per On Demand Linux t2.small Instance Hour 2,256.319 Hrs USD\u00a055.96 t2.small Linux instance usage cov..."
+    },
+    {
+      "keyword": "savings plan",
+      "recommendation": "t2.small Linux instance usage covered by Compute Savings Plans 2,256.319 Hrs (USD\u00a055.96) $0.0448 per On Demand Linux t3.medium Instance Hour 2,285.001 Hrs USD\u00a0102.37 t3.medium Linux instance usage cov..."
+    },
+    {
+      "keyword": "savings plan",
+      "recommendation": "t3.medium Linux instance usage covered by Compute Savings Plans 2,285.001 Hrs (USD\u00a0102.37) $0.0493 per On Demand Linux t3a.large Instance Hour 2,643.919 Hrs USD\u00a0130.35 t3a.large Linux instance usage c..."
+    },
+    {
+      "keyword": "savings plan",
+      "recommendation": "t3a.large Linux instance usage covered by Compute Savings Plans 2,643.919 Hrs (USD\u00a0130.35) $0.0496 per On Demand Linux t2.medium Instance Hour 4,227.609 Hrs USD\u00a0209.69 Description Usage Quantity Amoun..."
+    },
+    {
+      "keyword": "savings plan",
+      "recommendation": "t2.medium Linux instance usage covered by Compute Savings Plans 4,227.609 Hrs (USD\u00a0209.69) $0.056 per On Demand Linux m5a.large Instance Hour 77.479 Hrs USD\u00a04.34 m5a.large Linux instance usage covered..."
+    },
+    {
+      "keyword": "savings plan",
+      "recommendation": "m5a.large Linux instance usage covered by Compute Savings Plans 77.479 Hrs (USD\u00a04.34) $0.0986 per On Demand Linux t3a.xlarge Instance Hour 1,484 Hrs USD\u00a0146.32 t3a.xlarge Linux instance usage covered ..."
+    },
+    {
+      "keyword": "savings plan",
+      "recommendation": "t3a.xlarge Linux instance usage covered by Compute Savings Plans 1,484 Hrs (USD\u00a0146.32) $0.0992 per On Demand Linux t2.large Instance Hour 1,299.755 Hrs USD\u00a0128.94 t2.large Linux instance usage covere..."
+    },
+    {
+      "keyword": "savings plan",
+      "recommendation": "t2.large Linux instance usage covered by Compute Savings Plans 1,299.755 Hrs (USD\u00a0128.94) $0.101 per On Demand Linux m5.large Instance Hour 0.341 Hrs USD\u00a00.03 m5.large Linux instance usage covered by ..."
+    },
+    {
+      "keyword": "savings plan",
+      "recommendation": "m5.large Linux instance usage covered by Compute Savings Plans 0.341 Hrs (USD\u00a00.03) $0.111 per On Demand Linux m5a.xlarge Instance Hour 742 Hrs USD\u00a082.36 m5a.xlarge Linux instance usage covered by Com..."
+    },
+    {
+      "keyword": "savings plan",
+      "recommendation": "m5a.xlarge Linux instance usage covered by Compute Savings Plans 742 Hrs (USD\u00a082.36) $0.1111 per On Demand Linux m6a.xlarge Instance Hour 540.651 Hrs USD\u00a060.07 m6a.xlarge Linux instance usage covered ..."
+    },
+    {
+      "keyword": "savings plan",
+      "recommendation": "m6a.xlarge Linux instance usage covered by Compute Savings Plans 540.651 Hrs (USD\u00a060.07) $0.1792 per On Demand Linux t3.xlarge Instance Hour 742 Hrs USD\u00a0132.97 t3.xlarge Linux instance usage covered b..."
+    }
+  ],
+  "raw_text_sample": "Billing period\nJul 1 - Jul 31, 2025Account ID\n905794717327Bill status\nPendingDate printed\nAug 1, 2025\nAWS estimated bill summary\nService provider Total in USD\nAmazon Web Services India Private Limited USD\u00a08,133.60\nEstimated grand total: USD\u00a08,133.60\nPayment information(0) Total received paymentsUSD\u00a00.00\nNo data to display.\nHighest estimated cost by service provider\nAmazon Web Services India Private Limited\nHighest service spend\nService name Elastic Compute Cloud\nHighest service spend USD\u00a01,527.00\nTrend compared to prior month  17.4%\nHighest AWS Region spend\nRegion name Asia Paci\ufb01c (Mumbai)\nHighest AWS Region spend USD\u00a05,882.97\nTrend compared to prior month  28.1%\nCharges by service\nAmazon Web Services India Private Limited(26) Total pre-taxUSD\u00a06,892.88\nDescription Usage Quantity Amount in USD\nElastic Compute Cloud USD\u00a01,527.00\nAsia Paci\ufb01c (Mumbai) USD\u00a01,526.82\nAmazon Elastic Compute Cloud NatGateway USD\u00a0294.58\n$0.056 per GB Data Processed by NAT Gateways 3,005.336 GB USD\u00a0168.30\n$0.056 ..."
+}

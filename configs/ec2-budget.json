@@ -1,0 +1,30 @@
+{
+  "BudgetName": "EC2-Monthly-Budget",
+  "BudgetLimit": {
+    "Amount": "2000",
+    "Unit": "USD"
+  },
+  "TimeUnit": "MONTHLY",
+  "BudgetType": "COST",
+  "CostFilters": {
+    "Service": [
+      "Amazon Elastic Compute Cloud - Compute"
+    ]
+  },
+  "NotificationsWithSubscribers": [
+    {
+      "Notification": {
+        "NotificationType": "ACTUAL",
+        "ComparisonOperator": "GREATER_THAN",
+        "Threshold": 80,
+        "ThresholdType": "PERCENTAGE"
+      },
+      "Subscribers": [
+        {
+          "SubscriptionType": "EMAIL",
+          "Address": "admin@company.com"
+        }
+      ]
+    }
+  ]
+}

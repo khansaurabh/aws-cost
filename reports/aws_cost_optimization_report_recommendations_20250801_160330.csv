@@ -1,0 +1,16 @@
+Keyword,Recommendation
+savings plan,"t3.micro Linux instance usage covered by Compute Savings Plans 47.541 Hrs (USD 0.53) $0.0123 per On Demand Linux t3a.small Instance Hour 1,114.883 Hrs USD 13.71 t3a.small Linux instance usage covered ..."
+savings plan,"t3a.small Linux instance usage covered by Compute Savings Plans 1,114.883 Hrs (USD 13.71) $0.0124 per On Demand Linux t2.micro Instance Hour 1,962.951 Hrs USD 24.34 t2.micro Linux instance usage cover..."
+savings plan,"t2.micro Linux instance usage covered by Compute Savings Plans 1,962.951 Hrs (USD 24.34) $0.0224 per On Demand Linux t3.small Instance Hour 557.891 Hrs USD 12.50 t3.small Linux instance usage covered ..."
+savings plan,"t3.small Linux instance usage covered by Compute Savings Plans 557.891 Hrs (USD 12.50) $0.0246 per On Demand Linux t3a.medium Instance Hour 5,026.007 Hrs USD 123.64 t3a.medium Linux instance usage cov..."
+savings plan,"t3a.medium Linux instance usage covered by Compute Savings Plans 5,026.007 Hrs (USD 123.64) $0.0248 per On Demand Linux t2.small Instance Hour 2,256.319 Hrs USD 55.96 t2.small Linux instance usage cov..."
+savings plan,"t2.small Linux instance usage covered by Compute Savings Plans 2,256.319 Hrs (USD 55.96) $0.0448 per On Demand Linux t3.medium Instance Hour 2,285.001 Hrs USD 102.37 t3.medium Linux instance usage cov..."
+savings plan,"t3.medium Linux instance usage covered by Compute Savings Plans 2,285.001 Hrs (USD 102.37) $0.0493 per On Demand Linux t3a.large Instance Hour 2,643.919 Hrs USD 130.35 t3a.large Linux instance usage c..."
+savings plan,"t3a.large Linux instance usage covered by Compute Savings Plans 2,643.919 Hrs (USD 130.35) $0.0496 per On Demand Linux t2.medium Instance Hour 4,227.609 Hrs USD 209.69 Description Usage Quantity Amoun..."
+savings plan,"t2.medium Linux instance usage covered by Compute Savings Plans 4,227.609 Hrs (USD 209.69) $0.056 per On Demand Linux m5a.large Instance Hour 77.479 Hrs USD 4.34 m5a.large Linux instance usage covered..."
+savings plan,"m5a.large Linux instance usage covered by Compute Savings Plans 77.479 Hrs (USD 4.34) $0.0986 per On Demand Linux t3a.xlarge Instance Hour 1,484 Hrs USD 146.32 t3a.xlarge Linux instance usage covered ..."
+savings plan,"t3a.xlarge Linux instance usage covered by Compute Savings Plans 1,484 Hrs (USD 146.32) $0.0992 per On Demand Linux t2.large Instance Hour 1,299.755 Hrs USD 128.94 t2.large Linux instance usage covere..."
+savings plan,"t2.large Linux instance usage covered by Compute Savings Plans 1,299.755 Hrs (USD 128.94) $0.101 per On Demand Linux m5.large Instance Hour 0.341 Hrs USD 0.03 m5.large Linux instance usage covered by ..."
+savings plan,m5.large Linux instance usage covered by Compute Savings Plans 0.341 Hrs (USD 0.03) $0.111 per On Demand Linux m5a.xlarge Instance Hour 742 Hrs USD 82.36 m5a.xlarge Linux instance usage covered by Com...
+savings plan,m5a.xlarge Linux instance usage covered by Compute Savings Plans 742 Hrs (USD 82.36) $0.1111 per On Demand Linux m6a.xlarge Instance Hour 540.651 Hrs USD 60.07 m6a.xlarge Linux instance usage covered ...
+savings plan,m6a.xlarge Linux instance usage covered by Compute Savings Plans 540.651 Hrs (USD 60.07) $0.1792 per On Demand Linux t3.xlarge Instance Hour 742 Hrs USD 132.97 t3.xlarge Linux instance usage covered b...

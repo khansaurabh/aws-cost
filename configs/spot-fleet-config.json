@@ -1,0 +1,30 @@
+{
+  "IamFleetRole": "arn:aws:iam::905794717327:role/aws-ec2-spot-fleet-role",
+  "AllocationStrategy": "diversified",
+  "TargetCapacity": 2,
+  "SpotPrice": "0.05",
+  "LaunchSpecifications": [
+    {
+      "ImageId": "ami-0abcdef1234567890",
+      "InstanceType": "t3.medium",
+      "KeyName": "my-key-pair",
+      "SecurityGroups": [
+        {
+          "GroupId": "sg-12345678"
+        }
+      ],
+      "SubnetId": "subnet-12345678"
+    },
+    {
+      "ImageId": "ami-0abcdef1234567890",
+      "InstanceType": "t3a.medium",
+      "KeyName": "my-key-pair",
+      "SecurityGroups": [
+        {
+          "GroupId": "sg-12345678"
+        }
+      ],
+      "SubnetId": "subnet-12345678"
+    }
+  ]
+}

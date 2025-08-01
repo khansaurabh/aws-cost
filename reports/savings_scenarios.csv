@@ -1,0 +1,4 @@
+Scenario,Savings_Percentage,Monthly_Savings,Annual_Savings,Implementation_Effort,Timeframe,New_Monthly_Cost
+Conservative (Savings Plans Only),15%,"$1,220.04","$14,640.48",Low,30 days,"$6,913.56"
+Moderate (Savings Plans + Right-sizing),25%,"$2,033.40","$24,400.80",Medium,60 days,"$6,100.20"
+Aggressive (Full Optimization),35%,"$2,846.76","$34,161.12",High,90 days,"$5,286.84"
